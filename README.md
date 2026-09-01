@@ -1,6 +1,6 @@
 
-Linux performance troubleshooting lab - SOLUTION
-================================================
+Linux performance troubleshooting lab
+=====================================
 
 In this lab, your task is to analyze performance problems on a Linux machine. Your goal is to pinpoint the root cause of the performance issues and suggest possible solutions.
 
